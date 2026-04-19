@@ -1,0 +1,27 @@
+# CSC 446 Mini-project B: Research Paper Helper
+# Tested on Python 3.11 / Linux / CUDA 12.8 with an NVIDIA RTX 5090.
+# Should work on any CUDA 12.x-compatible GPU with ~8 GB of free VRAM.
+#
+# ─── Install order matters ──────────────────────────────────────────
+#
+# PyTorch must be installed first from the PyTorch CUDA index — the
+# default PyPI wheel is CPU-only. Pick the command for your hardware:
+#
+#   CUDA 12.8 (RTX 30xx / 40xx / 50xx, latest drivers):
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+#   CUDA 12.1 (older but widely supported):
+#     pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+#   CPU only (slow, for grading on a machine without a GPU):
+#     pip install torch
+#
+# Then install the rest:
+#     pip install -r requirements.txt
+
+transformers>=4.46,<5.0
+accelerate>=1.0
+sentence-transformers>=5.0,<6.0
+huggingface-hub>=0.34,<1.0
+python-telegram-bot>=22.0,<23.0
+arxiv>=3.0
